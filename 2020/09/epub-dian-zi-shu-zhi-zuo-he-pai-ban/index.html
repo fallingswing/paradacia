@@ -713,7 +713,7 @@
 </li>
 </ul>
 <h4 id="epub本质分析"><a href="#epub本质分析" class="headerlink" title="epub本质分析"></a>epub本质分析</h4><p>用the calibre e-book editor打开一本电子书。以《血与火：坦格利安王朝史》为例。其实epub文件就是一个包含了html、css和其他杂项文件的压缩包。</p>
-<img src="/2020/09/epub-dian-zi-shu-zhi-zuo-he-pai-ban/calibre1.jpg" class>
+<img src="/.space/2020/09//09/epub-dian-zi-shu-zhi-zuo-he-pai-ban/calibre1.jpg" class>
 
 <ul>
 <li>文本。html形式的文件，可以理解为静态网页。书籍的文字内容。</li>
@@ -727,9 +727,9 @@
 <h4 id="1-word"><a href="#1-word" class="headerlink" title="1.word"></a>1.word</h4><p>将txt所有内容复制进word中</p>
 <p><strong>使用正则表达式将书籍的章节名改为有层级的标题样式。</strong>保存</p>
 <p>你需要了解正则表达式的用法：<a href="https://www.cnblogs.com/whchensir/p/5768030.html" target="_blank" rel="noopener"><a href="https://www.cnblogs.com/whchensir/p/5768030.html" target="_blank" rel="noopener">Word 查找替换,通配符一览表</a></a></p>
-<img src="/2020/09/epub-dian-zi-shu-zhi-zuo-he-pai-ban/%E6%9B%BF%E6%8D%A2.jpg" class>
+<img src="/.space/2020/09//09/epub-dian-zi-shu-zhi-zuo-he-pai-ban/%E6%9B%BF%E6%8D%A2.jpg" class>
 
-<img src="/2020/09/epub-dian-zi-shu-zhi-zuo-he-pai-ban/%E6%95%88%E6%9E%9C.jpg" class>
+<img src="/.space/2020/09//09/epub-dian-zi-shu-zhi-zuo-he-pai-ban/%E6%95%88%E6%9E%9C.jpg" class>
 
 <p>这一步很重要，calibre的正则语法可能无法自动识别章节名，生成的epub可能会没有正确的目录。</p>
 <p>而依赖于阅读app自动识别章节也不一定可靠。</p>
@@ -737,12 +737,12 @@
 <h4 id="4-转换格式"><a href="#4-转换格式" class="headerlink" title="4.转换格式"></a>4.转换格式</h4><p>选中书籍，点击顶部工具栏【转换书籍】</p>
 <h4 id="5-填入书籍的元数据。"><a href="#5-填入书籍的元数据。" class="headerlink" title="5.填入书籍的元数据。"></a>5.填入书籍的元数据。</h4><p>包括书名、作者、出版商、标签、丛书、简介。还可以添加封面。</p>
 <h4 id="6-右上角选择输出为epub。确认。"><a href="#6-右上角选择输出为epub。确认。" class="headerlink" title="6.右上角选择输出为epub。确认。"></a>6.右上角选择输出为epub。确认。</h4><h4 id="7-制作完成。"><a href="#7-制作完成。" class="headerlink" title="7.制作完成。"></a>7.制作完成。</h4><p>用calibre内置阅读器打开。</p>
-<img src="/2020/09/epub-dian-zi-shu-zhi-zuo-he-pai-ban/%E6%88%90%E5%93%81.jpg" class>
+<img src="/.space/2020/09//09/epub-dian-zi-shu-zhi-zuo-he-pai-ban/%E6%88%90%E5%93%81.jpg" class>
 
 <h2 id="修改"><a href="#修改" class="headerlink" title="修改"></a>修改</h2><p>上面的图看得出来目录正确生成，首行缩进也有。但行间距和段间距太过狭窄。</p>
 <h4 id="1-编辑书籍"><a href="#1-编辑书籍" class="headerlink" title="1.编辑书籍"></a>1.编辑书籍</h4><p>选中书籍，点击顶部工具栏【编辑书籍】</p>
 <h4 id="2-查看段落的类选择器"><a href="#2-查看段落的类选择器" class="headerlink" title="2.查看段落的类选择器"></a>2.查看段落的类选择器</h4><p>在左边文件管理器中随便打开一个html文件，查看主要内容的源码。</p>
-<img src="/2020/09/epub-dian-zi-shu-zhi-zuo-he-pai-ban/ptag.jpg" class>
+<img src="/.space/2020/09//09/epub-dian-zi-shu-zhi-zuo-he-pai-ban/ptag.jpg" class>
 
 <p>这里，<code>&lt;p class=&quot;block_1&quot;&gt;</code>。</p>
 <h4 id="3-修改样式"><a href="#3-修改样式" class="headerlink" title="3.修改样式"></a>3.修改样式</h4><p>在左边文件管理器中打开<code>stylesheet.css</code>。修改block_1的属性</p>
@@ -757,10 +757,10 @@
     <span class="token property">margin-botton</span><span class="token punctuation">:</span> <span class="token number">0.6</span>em<span class="token punctuation">;</span><span class="token comment" spellcheck="true">/* 段落的上下边距*/</span>
     <span class="token property">line-height</span><span class="token punctuation">:</span>
     <span class="token punctuation">}</span><span aria-hidden="true" class="line-numbers-rows"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></span></code></pre>
-<img src="/2020/09/epub-dian-zi-shu-zhi-zuo-he-pai-ban/%E6%AE%B5%E8%90%BD.jpg" class>
+<img src="/.space/2020/09//09/epub-dian-zi-shu-zhi-zuo-he-pai-ban/%E6%AE%B5%E8%90%BD.jpg" class>
 
 <h4 id="4-另外一个例子"><a href="#4-另外一个例子" class="headerlink" title="4.另外一个例子"></a>4.另外一个例子</h4><p>以三体1中，正文和引文排版为例子。</p>
-<img src="/2020/09/epub-dian-zi-shu-zhi-zuo-he-pai-ban/%E4%B8%89%E4%BD%931.jpg" class>
+<img src="/.space/2020/09//09/epub-dian-zi-shu-zhi-zuo-he-pai-ban/%E4%B8%89%E4%BD%931.jpg" class>
 
 <p>实现引文内容和正文区分开。</p>
 <pre class="line-numbers language-css"><code class="language-css"><span class="token selector"><span class="token class">.yinyong</span> </span><span class="token punctuation">{</span>
@@ -1382,7 +1382,7 @@ code[class*="language-"], pre[class*="language-"] { white-space: pre !important;
             <br>
             
             &nbsp;<i class="fas fa-chart-area"></i>&nbsp;站点总字数:&nbsp;<span
-                class="white-color">72k</span>&nbsp;字
+                class="white-color">72.6k</span>&nbsp;字
             
             
             
